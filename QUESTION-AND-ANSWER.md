@@ -42,8 +42,8 @@ S. No | Objectives
 5 | Must be Semi automatic
 
 # PROBLEM DEFINITION VERSION 1.1
-
-Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits
+ 
+Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits the whole machine should be user friendly and should be within a cuboidal shape
 
 # 4. IDENTIFYING CONSTRAINTS
 
@@ -60,7 +60,7 @@ S. No | Constraints
 
 # PROBLEM DEFINITION 1.2
 
- Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits the whole machine should be user friendly and should be within a cuboidal shape it should dispense drill bits  of sizes 5 mm,6mm,7mm.
+ Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits the whole machine should be user friendly and should be within a cuboidal shape it should dispense drill bits  of sizes 5 mm,6mm,7mm.The total cost of the machine should not exceed 3500 rupees and the volume should not exceed 2 cubic feet.
 
 # ESTABLISH FUNCTIONS
  <html>
@@ -72,9 +72,8 @@ S. No | Functions
 1 | alert after every dispense
 2 | dispensing through 3 different compartments
 3 | user identification
+ 
+# problem definition 1.3
 
-
-
-
-
+Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits the whole machine should be user friendly and should be within a cuboidal shape it should dispense drill bits through three different compartments with three different sizes 5 mm,6mm,8 mm it should acquire volume of 3 cubic.
 
