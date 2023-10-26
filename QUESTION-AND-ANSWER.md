@@ -45,5 +45,19 @@ S. No | Objectives
 
 Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits the whole machine should be user friendly and should be within a cuboidal shape it should dispense drill bits through three different compartments with three different sizes 5 mm,6mm,8 mm it should acquire volume of 3 cubic feet and is supposed to be delivered within 3 months in order to alert after every dispense the machine should give a beep sound.
 
+# 4. IDENTIFYING CONSTRAINTS
+
+<html>
+<body>
+<!--StartFragment-->
+
+S. No | Constraints
+-- | --
+1 | The machine should be completed within 3 months
+2 | The total cost of the machine should be less than 3500
+3 | The size of the drill bit should be 5mm,6mm,7mm
+4 | volume should be 2 cubic feet
+
+
 
 
