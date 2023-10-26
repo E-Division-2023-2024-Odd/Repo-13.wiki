@@ -1,8 +1,19 @@
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+ 
+# ESTABLISH FUNCTIONS
+ <html>
+<body>
+<!--StartFragment-->
 
-Functions from User Perspective | Functions from Designer perspective
+S. No | Functions
+-- | --
+1 | alert after every dispense
+2 | dispensing through 3 different compartments
+3 | user identification
+
+# Functions from User Perspective | Functions from Designer perspective
 -- | --
 Dispense Drill Bits | Storage of Drill Bits
   | User  Input of Drill Bits
