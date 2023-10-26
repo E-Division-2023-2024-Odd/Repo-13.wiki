@@ -21,10 +21,10 @@
 
 S. No | Observation From Surveys | Requirements
 -- | -- | --
-1 | Size of the machine | It should be Compact
-2 | Cost | Budget of the machine must be less than 5000 Rupees
+1 | Size of the machine | It should be 2 cubic feet
+2 | Cost | Budget of the machine must be less than 3500 Rupees
 3 | Portability | It should be portable
-4 | Product quality | Machine must be light in weight but strong
+4 | Product quality | Machine must be light in weight
 5 | Working | Semi-Automatic
 
 # 3. IDENTIFYING CLIENT OBJECTIVES
@@ -35,15 +35,11 @@ S. No | Observation From Surveys | Requirements
 
 S. No | Objectives
 -- | --
-1 | Must be Compact
-2 | Must be quick
-3 | Must use various color
-4 | Must be Aesthetically pleasing
+1 | Must be Cuboid
+2 | Must be low budget
+3 | Must be user friendly
+4 | Must contain seperate compartment for different sizes
 5 | Must be Semi automatic
-
-<!--EndFragment-->
-</body>
-</html>
 
 
 
