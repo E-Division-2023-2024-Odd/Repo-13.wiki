@@ -73,7 +73,7 @@ S. No | Functions
 2 | dispensing through 3 different compartments
 3 | user identification
  
-# problem definition 1.3
+# PROBLEM DEFINITION 1.3
 
 Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits the whole machine should be user friendly and should be within a cuboidal shape it should dispense drill bits through three different compartments with three different sizes 5 mm,6mm,8 mm it should acquire volume of 3 cubic.
 
