@@ -14,6 +14,20 @@
   | Seperate Components for different Sizes | Yes | ✓ |   |  
   | What volume should it acquire | 2 cubic feet |   |   | ✓
 
-# 2 PROBLEM DEFINITION
+# 2 BASIC SURVEY REQUIREMENTS
+<html>
+<body>
+<!--StartFragment-->
 
-ZAIN DJFVJEDVCJ
+S. No | Observation From Surveys | Requirements
+-- | -- | --
+1 | Size of the machine | It should be Compact
+2 | Cost | Budget of the machine must be less than 5000 Rupees
+3 | Portability | It should be portable
+4 | Product quality | Machine must be light in weight but strong
+5 | Working | Semi-Automatic
+
+<!--EndFragment-->
+</body>
+</html>
+
