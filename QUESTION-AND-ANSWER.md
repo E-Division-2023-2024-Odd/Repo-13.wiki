@@ -14,7 +14,7 @@
   | Seperate Components for different Sizes | Yes | ✓ |   |  
   | What volume should it acquire | 2 cubic feet |   |   | ✓
 
-# 2 BASIC SURVEY REQUIREMENTS
+# 2. BASIC SURVEY REQUIREMENTS
 <html>
 <body>
 <!--StartFragment-->
@@ -30,4 +30,24 @@ S. No | Observation From Surveys | Requirements
 <!--EndFragment-->
 </body>
 </html>
+
+# 3. IDENTIFYING CLIENT OBJECTIVES
+
+<html>
+<body>
+<!--StartFragment-->
+
+S. No | Objectives
+-- | --
+1 | Must be Compact
+2 | Must be quick
+3 | Must use various color
+4 | Must be Aesthetically pleasing
+5 | Must be Semi automatic
+
+<!--EndFragment-->
+</body>
+</html>
+
+
 
