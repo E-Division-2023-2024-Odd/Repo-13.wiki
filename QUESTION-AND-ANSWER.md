@@ -27,10 +27,6 @@ S. No | Observation From Surveys | Requirements
 4 | Product quality | Machine must be light in weight but strong
 5 | Working | Semi-Automatic
 
-<!--EndFragment-->
-</body>
-</html>
-
 # 3. IDENTIFYING CLIENT OBJECTIVES
 
 <html>
