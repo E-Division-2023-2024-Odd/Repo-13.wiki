@@ -13,13 +13,7 @@
   | I want the machine to give alert after every dispense. | yes |   | ✓ |  
   | Seperate Components for different Sizes | Yes | ✓ |   |  
   | What volume should it acquire | 2 cubic feet |   |   | ✓
-  |   |   |   |   |  
-  |   |   |   |   |  
-
-
-</body>
-</html>
 
 # 2 PROBLEM DEFINITION
 
-Design a semi automatic drill bit dispenser within a low budget which is able to dispense drill bits the whole machine should be user friendly and should be within a cuboidal shape it should dispense drill bits through three different compartments with three different sizes 5 mm,6mm,8 mm it should acquire volume of 3 cubic 
+ZAIN DJFVJEDVCJ
