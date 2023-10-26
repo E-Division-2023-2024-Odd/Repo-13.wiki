@@ -13,14 +13,6 @@ S. No | Functions
 2 | dispensing through 3 different compartments
 3 | user identification
 
-# Functions from User Perspective | Functions from Designer perspective
--- | --
-Dispense Drill Bits | Storage of Drill Bits
-  | User  Input of Drill Bits
-  | Indication After Dispensing
-  | Switch on/off
-  | user identification
-
 
 # MORPHOLOGICAL CHART
 
