@@ -10,7 +10,7 @@
   | User-Friendly | Yes | ✓ |   |  
   | Model of whole DBD?Cube or Cuboid? | Cuboid | ✓ |   |  
   | Time to Deliver? | 3 Months |   |   | ✓
-  | I want the machine to give alert after every dispense. | yes |   | ✓ |  
+  | I want the machine to give alert after every dispense. | Yes |   | ✓ |  
   | Seperate Components for different Sizes | Yes | ✓ |   |  
   | What volume should it acquire | 2 cubic feet |   |   | ✓
 
