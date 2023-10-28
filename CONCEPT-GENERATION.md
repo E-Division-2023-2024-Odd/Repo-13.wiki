@@ -14,45 +14,6 @@ S. No | Functions
 3 | user identification
 
 
-# MORPHOLOGICAL CHART
+# FUNCTION TREE
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
--- | -- | -- | -- | -- | --
-1 | DISPENSING OF BITS | BASE STYLE DISPENSING | COIL STYLE DISPENSING | ROLLER STYLE DISPENSING | MAGAZINE STYLE DISPENSING
-
-
-
-
-
-2 | STORAGE OF BITS | VENDING MACHINE BASED | DRAWER SYSTEM | ROTATING DRUM | MACHINE AND CASSETTE
-
-
-
-
-
-3 | INDICATION OF DISPENSION | LED INDICATION | AUDIBLE ALERTS | DISPLAY SCREEN | TEXT MESSAGE
-
-
-
-
-
-4 | USER IDENTIFICATION | RETINA SCAN | FINGERPRINT SENSOR | FACE ID | PIN ACCESS
-
-
-
-
-
-5 | SWITCH ON/OFF | MOBILE PHONE | MANUAL BUTTON | RF SCAN | VOICE COMMAND
-
-
-
-
-
-
-<!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ede74488-dc40-4d6d-b7ae-73f1b9f3b979)
