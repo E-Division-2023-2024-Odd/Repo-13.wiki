@@ -59,9 +59,9 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{text-align:center;}
-.xl64
+.xl66
 	{font-weight:700;
 	text-align:center;}
 -->
@@ -72,17 +72,17 @@ td
 
 
 
-DESIGN   OBJECTIVES | WEIGHTS | DESIGN1(Z) | DESIGN2(DRA) | DESIGN3(BU) | DESIGN4(MD) | DESIGN5(MK) |  
--- | -- | -- | -- | -- | -- | -- | --
-COMPACT | 5 | + | - | DATUM | - | - |  
-QUICK | 7 | ++ | + | DATUM | 0 | 0 |  
-VARIOUS COLOURS | 8 | + | 0 | DATUM | - | - |  
-AESTHETICALLY PLEASING | 6 | + | 0 | DATUM | - | - |  
-SEMI AUTOMATIC | 9 | + | + | DATUM | + | + |  
-SCORE(+) |   | 42 | 16 |   | 9 | 9 |  
-SCORE(-) |   | 0 | -5 |   | -19 | -14 |  
-TOTAL |   | 42 | 11 |   | -10 | -5 |  
-  |   |   |   |   |   |   |  
+DESIGN   OBJECTIVES | WEIGHTS | DESIGN1(Z) | DESIGN2(DRA) | DESIGN3(BU) | DESIGN4(MD) | DESIGN5(MK)
+-- | -- | -- | -- | -- | -- | --
+COMPACT | 5 | - | - | DATUM | - | -
+QUICK | 7 | ++ | + | DATUM | 0 | 0
+VARIOUS COLOURS | 8 | + | 0 | DATUM | - | -
+AESTHETICALLY PLEASING | 6 | + | 0 | DATUM | - | -
+SEMI AUTOMATIC | 9 | + | + | DATUM | + | +
+SCORE(+) |   | 42 | 16 |   | 9 | 9
+SCORE(-) |   | -5 | -5 |   | -19 | -14
+TOTAL |   | 37 | 11 |   | -10 | -5
+  |   |   |   |   |   |  
 
 
 
