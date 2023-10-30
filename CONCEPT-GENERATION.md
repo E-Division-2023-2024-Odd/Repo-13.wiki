@@ -35,6 +35,8 @@ S. No | Functions
 # DESIGN 4
 ![IMG_0933](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/794d11bd-f84c-463d-b2b5-3e49d08b259d)
 
+# DESIGN 5
+![WhatsApp Image 2023-10-30 at 20 51 20_b30d9ba9](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/463a4b1f-f20b-4863-b12d-7839b74bccc2)
 
 
 
