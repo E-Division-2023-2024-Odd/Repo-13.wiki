@@ -22,6 +22,12 @@ S. No | Functions
 ![morpho](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/e7a459c9-dfb6-47ca-b0b6-482a1f9387d0)
 
 # DESIGN 1
+![IMG-20231025-WA0019](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/99fd36e8-7eef-4b87-9984-716630c1adca)
+
+# DESIGN 2
+![IMG20231025201110](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/c341fd0e-4c93-4bac-ac98-1b389c402857)
+
+# DESIGN 3
 
 
 
