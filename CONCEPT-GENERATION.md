@@ -16,7 +16,8 @@ S. No | Functions
 
 # FUNCTION TREE
 
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ede74488-dc40-4d6d-b7ae-73f1b9f3b979)
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/80beae1c-cb3a-4f95-992e-bd039a191395)
+
 
 # MORPHOLOGICAL CHART
 ![MORP](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/661a6d33-d169-4fd7-9660-b7d6433af484)
