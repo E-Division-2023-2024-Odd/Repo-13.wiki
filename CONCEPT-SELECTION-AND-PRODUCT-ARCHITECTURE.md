@@ -186,6 +186,8 @@ DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE
 ![IMG-20231025-WA0019 (1)](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/c277506c-d7e5-4830-a5ab-d0e94ce1d19c)
 
 # PRODUCT ARCHITECTURE
+![CLUSTYERING](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ebb72a6b-4c04-4d99-b387-d6f557cb9837)
+
 
 # SUBSYSTEM LIST
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -251,11 +253,6 @@ SL. NO | SUBSYSTEM
 4 | ALERTING UNIT
 5 | DISPENSING UNIT
 
-
-
-</body>
-
-</html>
 
 
 
