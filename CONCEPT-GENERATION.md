@@ -27,7 +27,7 @@ S. No | Functions
 ![IMG-20231025-WA0019](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/99fd36e8-7eef-4b87-9984-716630c1adca)
 
 # DESIGN 2
-![IMG20231025201110](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/c341fd0e-4c93-4bac-ac98-1b389c402857)
+![design m](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/cb0b7082-45b4-4b1d-8278-7b6f7bf9920e)
 
 # DESIGN 3
 ![20231030_105056](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/85b78a79-6ca6-429a-8397-705c6d52ce4a)
