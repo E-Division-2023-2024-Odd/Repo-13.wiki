@@ -31,6 +31,8 @@ S. No | Functions
 # DESIGN 3
 ![20231030_105056](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/85b78a79-6ca6-429a-8397-705c6d52ce4a)
 
+# DESIGN 4
+![IMG_0933](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/794d11bd-f84c-463d-b2b5-3e49d08b259d)
 
 
 
