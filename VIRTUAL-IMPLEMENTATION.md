@@ -10,6 +10,8 @@
 ![1700404999961](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/9be911d4-6d74-4b74-804c-eda284c13e1b)
 
 # 6.2 3D MODEL OF ALL THE PARTS
+# MOTOR
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/fff621e7-edce-4481-9de6-720507a9c459)
 
 
 
