@@ -186,8 +186,7 @@ DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE
 ![IMG-20231025-WA0019 (1)](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/c277506c-d7e5-4830-a5ab-d0e94ce1d19c)
 
 # PRODUCT ARCHITECTURE
-![CLUSTYERING](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ebb72a6b-4c04-4d99-b387-d6f557cb9837)
-
+![20231119_200629](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/fb7662f2-2397-4b7f-bc50-ee19db70deb5)
 
 # SUBSYSTEM LIST
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
