@@ -3,7 +3,8 @@
 ![_storage_emulated_0_DCIM_ convert_security_files_1700403058431](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/f67a95f0-7223-4555-ad96-6e6f907e7fbb)
 
 # 6.1.2 DISPENSING
-![1700404999961](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/9be911d4-6d74-4b74-804c-eda284c13e1b)
+![1700414090192](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/9e1cad48-12bf-4336-ad1f-eb8353f69543)
+
 
 # 6.1.3 USER INPUT
 ![PXL_20231119_201646732 MP](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/6722ff73-8041-4152-acbc-83e8d2fced0f)
