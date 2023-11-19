@@ -19,6 +19,7 @@
 # 6.2 3D MODEL OF ALL THE PARTS
 
 # 6.2.1 SENSING
+![Screenshot_2023-11-19-22-50-00-94_99c04817c0de5652397fc8b56c3b3817](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/4007c5bc-3008-4658-bdf8-8dddea5f098f)
 
 # 6.2.2 DISPENSING
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/31f9685e-813e-4c8b-80c3-a1d6bbb8a714)
