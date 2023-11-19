@@ -36,7 +36,7 @@
 # STEPPER MOTOR
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
 
-#LED 
+# LED 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
 
 # CIRCUIT DIAGRAM
