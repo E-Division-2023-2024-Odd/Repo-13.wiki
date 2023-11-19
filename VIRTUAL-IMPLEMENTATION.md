@@ -17,6 +17,25 @@
 
 # 6.2 3D MODEL OF ALL THE PARTS
 
+# 6.2.1 SENSING
+
+# 6.2.2 DISPENSING
+![Screenshot (7)](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/0ccfd684-4ca6-49a8-8012-460d125ebe72)
+
+# 6.2.3 USER INPUT
+![IMG-20231116-WA0011](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/17348234-9426-47b1-b5e7-ed2a23337ef0)
+
+# 6.2.4 SWITCH
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/1a773da2-a9cc-44a9-b6dd-377ef20ea5f4)
+
+# 6.2.5 STORAGE
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/24aff6d7-d4b7-4d4b-9ead-c10309b0f7b0)
+
+
+
+
+
+
 
 
 
