@@ -36,12 +36,14 @@
 # STEPPER MOTOR
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
 
+#LED 
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
+
 # CIRCUIT DIAGRAM
 # DRAWING UNIT
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/406830d4-a1a0-46c9-8496-cc6494c006e2)
 
 # INDICATION UNIT
-
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/8a9a7cb6-eceb-43e5-bd36-eadc35e5e14a)
 
 
