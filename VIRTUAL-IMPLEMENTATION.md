@@ -12,11 +12,11 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/aa3b9b85-b3fa-4e34-b8aa-65dba01f63d0)
 
 # 6.1.5 STORAGE
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/21e93b1e-5ee9-4c65-8312-1bd33ce10b29)
 
 
 # 6.2 3D MODEL OF ALL THE PARTS
-# MOTOR
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/fff621e7-edce-4481-9de6-720507a9c459)
+
 
 
 
