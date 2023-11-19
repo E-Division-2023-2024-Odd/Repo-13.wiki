@@ -183,7 +183,7 @@ DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE
   |   |   |  
 
 # SELECTED DESIGN (DESIGN 1)
-![IMG-20231025-WA0019 (1)](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/c277506c-d7e5-4830-a5ab-d0e94ce1d19c)
+![1700414090192](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/d6e64f97-8ad3-4fe2-bbfa-8e2da1d0c6fa)
 
 # PRODUCT ARCHITECTURE
 ![20231119_200629](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/fb7662f2-2397-4b7f-bc50-ee19db70deb5)
