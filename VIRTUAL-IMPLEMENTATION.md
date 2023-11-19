@@ -36,7 +36,8 @@
 # STEPPER MOTOR
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
 
-3 CIRCUIT DIAGRAM
+# CIRCUIT DIAGRAM
+# DRAWING UNIT
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/406830d4-a1a0-46c9-8496-cc6494c006e2)
 
 
