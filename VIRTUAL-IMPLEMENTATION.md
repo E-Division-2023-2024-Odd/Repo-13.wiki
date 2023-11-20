@@ -48,27 +48,7 @@
 
 # MECHANISMS AND RESOURCE SPECIFICATIONS
 # STEPPER MOTOR 1
-F = Mg 
-F = FORCE
-M = MASS
-g = ACCETERALTION DUE TO GRAVITY
-F = (1.5)kg * (9.8) m\s2
-F = 14.7 kgm\s2
-
-
-FACTOR OF SAFETY = 1.5
-
-Torque = F * r (in N-m)(SI UNIT) 
-F = FORCE ACTING ON THE BODY
-R = RADIUS OF CYLINDER
-T = TORQUE (SI UNIT KG - CM)
-T = (14.7) kgm\s2 * (0.0459) m 
-T = 0.67473 kg\s2  
-
-
-
-
-
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ae9c6be5-2c7d-4186-a1af-8e91465c5d51)
 
 
 
