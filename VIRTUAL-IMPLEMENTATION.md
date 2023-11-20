@@ -65,8 +65,7 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/5a580ef3-e3cc-45c8-ab6d-f443d0c4c26d)
 
 
-#BATTERY SIZING
-
+ ##BATTERY SIZING 
 
 
 
