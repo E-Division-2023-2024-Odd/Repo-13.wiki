@@ -47,6 +47,7 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/8a9a7cb6-eceb-43e5-bd36-eadc35e5e14a)
 
 # MECHANISMS AND RESOURCE SPECIFICATIONS
+# MOTOR SIZING
 # STEPPER MOTOR 1
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ae9c6be5-2c7d-4186-a1af-8e91465c5d51)
 
