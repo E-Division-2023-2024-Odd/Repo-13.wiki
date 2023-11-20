@@ -48,7 +48,22 @@
 
 # MECHANISMS AND RESOURCE SPECIFICATIONS
 # STEPPER MOTOR 1
-torque = 
+F = Mg 
+F = FORCE
+M = MASS
+g = ACCETERALTION DUE TO GRAVITY
+F = (1.5)kg * (9.8) m\s2
+F = 14.7 kgm\s2
+
+
+FACTOR OF SAFETY = 1.5
+
+Torque = F * r (in N-m)(SI UNIT) 
+F = FORCE ACTING ON THE BODY
+R = RADIUS OF CYLINDER
+T = TORQUE (SI UNIT KG - CM)
+T = (14.7) kgm\s2 * (0.0459) m 
+T = 0.67473 kg\s2  
 
 
 
