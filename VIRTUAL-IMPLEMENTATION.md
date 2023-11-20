@@ -50,6 +50,9 @@
 # STEPPER MOTOR 1
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ae9c6be5-2c7d-4186-a1af-8e91465c5d51)
 
+# STEPPER MOTOR 2
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/5a580ef3-e3cc-45c8-ab6d-f443d0c4c26d)
+
 
 
 
