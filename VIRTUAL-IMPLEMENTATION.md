@@ -66,10 +66,69 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/5a580ef3-e3cc-45c8-ab6d-f443d0c4c26d)
 
 
-# # BATTERY SIZING 
+# BATTERY SIZING 
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/mahes/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/mahes/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</head>
+
+<body link="#0563C1" vlink="#954F72">
 
 
- ## |SL.NO|COMPONENT|QUANTITY|OPERATING VOLTAGE|OPERATING CURRENT OF EACH COMPNENT |TOTAL CURRENT|
-##   | 1   |28byj-48 Stepper motor|2|5V|40mA|80mA|                                       
-##  |2    |LED|1|3.5V|30mA|30mA|
-##  |3    |HC - 05 Bluetooth module|3.3V|50mA|50mA|
+SL. NO | COMPONENT | QUANTITY | OPERATING VOLTAGE | OPERATING CURRENT OF EACH COMPONENT | TOTAL CURRENT
+-- | -- | -- | -- | -- | --
+1 | 28byj-48 stepper motor | 2 | 5V | 40mA | 80mA
+2 | LED | 1 | 3.5V | 30mA | 30mA
+3 | HC -05 BLUETOOTH MODULE | 1 | 3.3V | 50mA | 50mA
+
+
+
+</body>
+
+</html>
+
+
