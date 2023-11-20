@@ -33,10 +33,10 @@
 # 6.2.5 STORAGE
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/98645a5c-61ec-458c-a965-549527b9ffd4)
 
-# STEPPER MOTOR
+# 6.2.6 STEPPER MOTOR
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
 
-# LED 
+# 6.2.7 LED 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
 
 # CIRCUIT DIAGRAM
