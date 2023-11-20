@@ -48,7 +48,7 @@
 
 # MECHANISMS AND RESOURCE SPECIFICATIONS
 # STEPPER MOTOR 1
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/3a3784c6-27f0-4e99-9c2e-3f58f232f0cb)
+torque = 
 
 
 
