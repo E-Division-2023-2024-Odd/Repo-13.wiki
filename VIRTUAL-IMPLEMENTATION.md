@@ -46,6 +46,16 @@
 # 6.3.2 INDICATION UNIT
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/8a9a7cb6-eceb-43e5-bd36-eadc35e5e14a)
 
+# 6.4 FLOWCHART
+# INDICATION UNIT
+<img width="195" alt="image" src="https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/8a30ebbe-e135-4fc0-a376-d17df07cef75">
+
+# DRAWING UNIT
+
+
+# FINAL FLOWCHART
+
+
 # 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS
 # MOTOR SIZING
 # 6.4.1 STEPPER MOTOR 1
