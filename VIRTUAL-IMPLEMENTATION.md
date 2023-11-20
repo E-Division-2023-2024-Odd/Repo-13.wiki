@@ -68,7 +68,3 @@
 # # BATTERY SIZING 
 
 
- ## |SL.NO|COMPONENT|QUANTITY|OPERATING VOLTAGE|OPERATING CURRENT OF EACH COMPNENT |TOTAL CURRENT|
-##   | 1   |28byj-48 Stepper motor|2|5V|40mA|80mA|                                       
-##  |2    |LED|1|3.5V|30mA|30mA|
-##  |3    |HC - 05 Bluetooth module|3.3V|50mA|50mA|
