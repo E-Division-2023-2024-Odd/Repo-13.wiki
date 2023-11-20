@@ -66,7 +66,8 @@
 
 
  ##BATTERY SIZING 
-
-
+ |SL.NO|COMPONENT|QUANTITY|OPERATING VOLTAGE|OPERATING CURRENT |TOTAL CURRENT|
+                                            | OF EACH COMPNENT|
+ 
 
 
