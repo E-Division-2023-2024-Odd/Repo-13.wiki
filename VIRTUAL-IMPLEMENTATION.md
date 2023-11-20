@@ -51,9 +51,10 @@
 <img width="195" alt="image" src="https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/8a30ebbe-e135-4fc0-a376-d17df07cef75">
 
 # DRAWING UNIT
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/e0b2d2bd-bb8c-4230-bd8a-af5c9841cf93)
 
 
-# FINAL FLOWCHART
+
 
 
 # 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS
@@ -68,3 +69,7 @@
 # # BATTERY SIZING 
 
 
+ ## |SL.NO|COMPONENT|QUANTITY|OPERATING VOLTAGE|OPERATING CURRENT OF EACH COMPNENT |TOTAL CURRENT|
+##   | 1   |28byj-48 Stepper motor|2|5V|40mA|80mA|                                       
+##  |2    |LED|1|3.5V|30mA|30mA|
+##  |3    |HC - 05 Bluetooth module|3.3V|50mA|50mA|
