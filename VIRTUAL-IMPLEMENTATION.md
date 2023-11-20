@@ -39,19 +39,19 @@
 # 6.2.7 LED 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
 
-# CIRCUIT DIAGRAM
-# DRAWING UNIT
+# 6.3 CIRCUIT DIAGRAM
+# 6.3.1 DRAWING UNIT
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/406830d4-a1a0-46c9-8496-cc6494c006e2)
 
-# INDICATION UNIT
+# 6.3.2 INDICATION UNIT
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/8a9a7cb6-eceb-43e5-bd36-eadc35e5e14a)
 
-# MECHANISMS AND RESOURCE SPECIFICATIONS
+# 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS
 # MOTOR SIZING
-# STEPPER MOTOR 1
+# 6.4.1 STEPPER MOTOR 1
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ae9c6be5-2c7d-4186-a1af-8e91465c5d51)
 
-# STEPPER MOTOR 2
+# 6.4.2 STEPPER MOTOR 2
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/5a580ef3-e3cc-45c8-ab6d-f443d0c4c26d)
 
 
