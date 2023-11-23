@@ -47,11 +47,9 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/8a9a7cb6-eceb-43e5-bd36-eadc35e5e14a)
 
 # 6.4 FLOWCHART
-# INDICATION UNIT
-<img width="195" alt="image" src="https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/8a30ebbe-e135-4fc0-a376-d17df07cef75">
+# indication and dispensing unit
+<img width="260" alt="image" src="https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/f4ef407e-328c-4535-bb24-7676caa1e26d">
 
-# DRAWING UNIT
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/e0b2d2bd-bb8c-4230-bd8a-af5c9841cf93)
 
 
 
