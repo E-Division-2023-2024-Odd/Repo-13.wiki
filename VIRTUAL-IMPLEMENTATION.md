@@ -152,8 +152,10 @@ SL. NO | COMPONENT | QUANTITY | OPERATING VOLTAGE | OPERATING CURRENT OF EACH CO
 
 
 # FINAL ASSEMBLY
-![Screenshot 2023-11-24 092915](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/d997eac1-d9fa-48f2-b976-663ceff6382e)
-![Screenshot 2023-11-24 092930](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/212061ef-4174-44d3-90d4-7f2a8ea50be6)
+![Screenshot 2023-11-24 223507](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/58f8294a-631d-4d95-884c-523346bcbe19)
+![Screenshot 2023-11-24 223519](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/b26c804e-8656-4cdd-817b-ef679e83bac5)
+![Screenshot 2023-11-24 223536](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/62073845-1489-44c0-b0c3-8f300a7ca9c9)
+
 
 </body>
 
