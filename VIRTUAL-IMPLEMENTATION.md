@@ -32,16 +32,22 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/1a773da2-a9cc-44a9-b6dd-377ef20ea5f4)
 
 # 6.2.5 STORAGE (bhavani)
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/b72826dd-869e-41fa-a37d-d8b4723bf33b)
 
 
-# 6.2.6 STEPPER MOTOR
+# 6.2.6 STEPPER MOTOR (BHAVANI)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
 
-# 6.2.7 LED 
+# 6.2.7 LED (DAVALABI)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
 
-# FIXING CLAMPS
+# FIXING CLAMPS (MANJUNATH)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2f2aef67-3475-4b07-954a-4b903b9c099c)
+
+# MOTOR WITH DISC (MANJUNATH)
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/f0982e67-5686-42ca-bcff-3622311bead2)
+
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/63937173-033d-43ea-835e-357258445944)
 
 # 6.3 CIRCUIT DIAGRAM (zain)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/a4f25b1a-106e-4009-b316-f0a32d614f57)
@@ -54,7 +60,7 @@
 # DRAWING UNIT
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/e0b2d2bd-bb8c-4230-bd8a-af5c9841cf93)
 
-# 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS
+# 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS (BHAVANI)
 # BATTERY SIZING 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
