@@ -3,7 +3,8 @@
 ![_storage_emulated_0_DCIM_ convert_security_files_1700403058431](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/f67a95f0-7223-4555-ad96-6e6f907e7fbb)
 
 # 6.1.2 DISPENSING
-![1700414090192](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/9e1cad48-12bf-4336-ad1f-eb8353f69543)
+![IMG-20231123-WA0039](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/741023ab-3ee8-4c4a-bbd9-a2f28b5530a5)
+
 
 
 # 6.1.3 USER INPUT
@@ -13,7 +14,8 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/aa3b9b85-b3fa-4e34-b8aa-65dba01f63d0)
 
 # 6.1.5 STORAGE
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/21e93b1e-5ee9-4c65-8312-1bd33ce10b29)
+![IMG-20231123-WA0039](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/0355809c-b101-434a-87d7-8edb8f379f50)
+
 
 
 # 6.2 3D MODEL OF ALL THE PARTS
@@ -31,7 +33,7 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/1a773da2-a9cc-44a9-b6dd-377ef20ea5f4)
 
 # 6.2.5 STORAGE
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/98645a5c-61ec-458c-a965-549527b9ffd4)
+
 
 # 6.2.6 STEPPER MOTOR
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
@@ -40,30 +42,17 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
 
 # 6.3 CIRCUIT DIAGRAM
-# 6.3.1 DRAWING UNIT
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/406830d4-a1a0-46c9-8496-cc6494c006e2)
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/a4f25b1a-106e-4009-b316-f0a32d614f57)
 
-# 6.3.2 INDICATION UNIT
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/8a9a7cb6-eceb-43e5-bd36-eadc35e5e14a)
 
 # 6.4 FLOWCHART
-# indication and dispensing unit
-<img width="260" alt="image" src="https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/f4ef407e-328c-4535-bb24-7676caa1e26d">
+# INDICATION UNIT
+<img width="195" alt="image" src="https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/8a30ebbe-e135-4fc0-a376-d17df07cef75">
 
-
-
-
-
+# DRAWING UNIT
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/e0b2d2bd-bb8c-4230-bd8a-af5c9841cf93)
 
 # 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS
-# MOTOR SIZING
-# 6.4.1 STEPPER MOTOR 1
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/ae9c6be5-2c7d-4186-a1af-8e91465c5d51)
-
-# 6.4.2 STEPPER MOTOR 2
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/5a580ef3-e3cc-45c8-ab6d-f443d0c4c26d)
-
-
 # BATTERY SIZING 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
