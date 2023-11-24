@@ -37,7 +37,7 @@
 
 
 # 6.2.6 STEPPER MOTOR
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
+![Screenshot 2023-11-24 101554](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/6587e66a-456d-4d63-bc0b-d499f879d42a)
 
 # 6.2.7 LED 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
