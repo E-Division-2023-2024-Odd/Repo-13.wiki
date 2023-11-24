@@ -35,14 +35,27 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/b72826dd-869e-41fa-a37d-d8b4723bf33b)
 
 
+
 # 6.2.6 STEPPER MOTOR
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/018b091e-ea0c-4c59-9300-b1ca1b81f392)
 
 # 6.2.7 LED 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
 
+# NUTS
+![Screenshot 2023-11-24 100944](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/4e01424f-f1b0-4df8-803e-d2554aad7601)
+
+# BOLTS
+![Screenshot 2023-11-24 100754](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/13e7a90a-9e37-412f-a90b-7eac836396d4)
+
+# SUPORTING STANDS
+![Screenshot 2023-11-24 100836](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/5d1d5597-38a9-4a48-b3c9-fa1a4e844746)
+
 # FIXING CLAMPS 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2f2aef67-3475-4b07-954a-4b903b9c099c)
+
+# DISC WITH HOLES
+![Screenshot 2023-11-22 224831](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/db972566-d9a9-42ca-a791-59f1d0c634e2)
 
 # MOTOR WITH DISC 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/f0982e67-5686-42ca-bcff-3622311bead2)
@@ -59,7 +72,7 @@
 # DRAWING UNIT
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/e0b2d2bd-bb8c-4230-bd8a-af5c9841cf93)
 
-# 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS (BHAVANI)
+# 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS 
 # BATTERY SIZING 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -120,9 +133,11 @@ SL. NO | COMPONENT | QUANTITY | OPERATING VOLTAGE | OPERATING CURRENT OF EACH CO
 3 | HC -05 BLUETOOTH MODULE | 1 | 3.3V | 50mA | 50mA
 
 
+# FINAL ASSEMBLY
+![Screenshot 2023-11-24 092915](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/d997eac1-d9fa-48f2-b976-663ceff6382e)
+![Screenshot 2023-11-24 092930](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/212061ef-4174-44d3-90d4-7f2a8ea50be6)
 
 </body>
 
 </html>
-
 
