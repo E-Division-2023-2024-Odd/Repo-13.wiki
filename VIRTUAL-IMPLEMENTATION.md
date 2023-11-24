@@ -23,7 +23,7 @@
 ![Screenshot_2023-11-19-22-50-00-94_99c04817c0de5652397fc8b56c3b3817](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/4007c5bc-3008-4658-bdf8-8dddea5f098f)
 
 # 6.2.2 DISPENSING (zain)
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/31f9685e-813e-4c8b-80c3-a1d6bbb8a714)
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/27069d79-aa87-4c88-a89e-f12d97587c87)
 
 # 6.2.3 USER INPUT (manjunath)
 ![IMG-20231123-WA0040](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/0d46b9f4-16b9-40bc-b5c7-72a2518684aa)
