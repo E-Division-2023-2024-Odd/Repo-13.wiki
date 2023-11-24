@@ -8,7 +8,8 @@
 
 
 # 6.1.3 USER INPUT
-![PXL_20231119_201646732 MP](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/6722ff73-8041-4152-acbc-83e8d2fced0f)
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/82c15453-164c-4956-9fb2-2a15d188605b)
+
 
 # 6.1.4 SWITCH
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/aa3b9b85-b3fa-4e34-b8aa-65dba01f63d0)
