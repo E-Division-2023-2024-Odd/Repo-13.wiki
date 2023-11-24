@@ -1,38 +1,37 @@
 # 6.1 2D SKETCHES OF ALL PARTS
-# 6.1.1 SENSING
+# 6.1.1 SENSING (Davalabi)
 ![_storage_emulated_0_DCIM_ convert_security_files_1700403058431](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/f67a95f0-7223-4555-ad96-6e6f907e7fbb)
 
-# 6.1.2 DISPENSING
+# 6.1.2 DISPENSING (zain)
 ![IMG-20231123-WA0039](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/741023ab-3ee8-4c4a-bbd9-a2f28b5530a5)
 
 
 
-# 6.1.3 USER INPUT
+# 6.1.3 USER INPUT (manjunath)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/82c15453-164c-4956-9fb2-2a15d188605b)
 
 
-# 6.1.4 SWITCH
+# 6.1.4 SWITCH (mahesh)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/aa3b9b85-b3fa-4e34-b8aa-65dba01f63d0)
 
-# 6.1.5 STORAGE
+# 6.1.5 STORAGE (bhavani)
 ![IMG-20231123-WA0039](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/0355809c-b101-434a-87d7-8edb8f379f50)
 
 # 6.2 3D MODEL OF ALL THE PARTS
 
-# 6.2.1 SENSING
+# 6.2.1 SENSING (Davalabi)
 ![Screenshot_2023-11-19-22-50-00-94_99c04817c0de5652397fc8b56c3b3817](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/4007c5bc-3008-4658-bdf8-8dddea5f098f)
 
-# 6.2.2 DISPENSING
+# 6.2.2 DISPENSING (zain)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/31f9685e-813e-4c8b-80c3-a1d6bbb8a714)
 
-# 6.2.3 USER INPUT
+# 6.2.3 USER INPUT (manjunath)
 ![IMG-20231123-WA0040](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/0d46b9f4-16b9-40bc-b5c7-72a2518684aa)
 
-
-# 6.2.4 SWITCH
+ # 6.2.4 SWITCH (mahesh)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/1a773da2-a9cc-44a9-b6dd-377ef20ea5f4)
 
-# 6.2.5 STORAGE
+# 6.2.5 STORAGE (bhavani)
 
 
 # 6.2.6 STEPPER MOTOR
@@ -40,6 +39,9 @@
 
 # 6.2.7 LED 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
+
+# FIXING CLAMPS
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2f2aef67-3475-4b07-954a-4b903b9c099c)
 
 # 6.3 CIRCUIT DIAGRAM (zain)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/a4f25b1a-106e-4009-b316-f0a32d614f57)
