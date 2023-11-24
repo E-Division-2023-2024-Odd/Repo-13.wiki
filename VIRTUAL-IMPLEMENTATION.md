@@ -73,6 +73,24 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/e0b2d2bd-bb8c-4230-bd8a-af5c9841cf93)
 
 # 6.4 MECHANISMS AND RESOURCE SPECIFICATIONS 
+# MOTOR SIZING OF STEPPER MOTOR
+
+Torque= F*r(in N-m)(SI Unit) where F-Force acting on the body, r-Level arm length T-torque
+
+Volume= 17.1404*10^-2 m^3(IN SI UNIT)
+
+Mass=m=(0.1316)Kg(IN SI UNIT)
+
+g= acceleration due to gravity(9.8 m/s^2)
+
+F=mg=(1.2900)(AS PER NEWTON'S SECOND LAW OF MOTION)
+
+Factor of Safety= 1.5
+
+Torque= 0.083592 Nm Torque= 0.835 Kg-cm
+
+HENCE, We are required 28byj-48 Stepper Motor
+
 # BATTERY SIZING 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
