@@ -50,8 +50,7 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/63937173-033d-43ea-835e-357258445944)
 
 # 6.3 CIRCUIT DIAGRAM
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/a4f25b1a-106e-4009-b316-f0a32d614f57)
-
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032621/3999f0f8-6c06-4a42-8de7-0d6a2ebdf5f2)
 
 # 6.4 FLOWCHART 
 # INDICATION UNIT
