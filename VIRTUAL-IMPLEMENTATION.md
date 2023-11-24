@@ -16,8 +16,6 @@
 # 6.1.5 STORAGE
 ![IMG-20231123-WA0039](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/0355809c-b101-434a-87d7-8edb8f379f50)
 
-
-
 # 6.2 3D MODEL OF ALL THE PARTS
 
 # 6.2.1 SENSING
@@ -27,7 +25,8 @@
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/31f9685e-813e-4c8b-80c3-a1d6bbb8a714)
 
 # 6.2.3 USER INPUT
-![IMG-20231116-WA0011](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/17348234-9426-47b1-b5e7-ed2a23337ef0)
+![IMG-20231123-WA0040](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/0d46b9f4-16b9-40bc-b5c7-72a2518684aa)
+
 
 # 6.2.4 SWITCH
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/1a773da2-a9cc-44a9-b6dd-377ef20ea5f4)
@@ -41,11 +40,11 @@
 # 6.2.7 LED 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/2af7654a-7470-40e4-a302-0c2ee6bf06fb)
 
-# 6.3 CIRCUIT DIAGRAM
+# 6.3 CIRCUIT DIAGRAM (zain)
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/147628639/a4f25b1a-106e-4009-b316-f0a32d614f57)
 
 
-# 6.4 FLOWCHART
+# 6.4 FLOWCHART (Mahesh)
 # INDICATION UNIT
 <img width="195" alt="image" src="https://github.com/E-Division-2023-2024-Odd/Repo-13/assets/149032651/8a30ebbe-e135-4fc0-a376-d17df07cef75">
 
